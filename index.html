@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rope Access Maintenance Co. — Facade Repairs & Rope Access Trades</title>
+<meta name="description" content="Trade-qualified rope access technicians. Facade repairs, coatings, leak detection, roof and gutter work — inspected, repaired and reported in one visit. No scaffold, no road closure.">
+<meta name="theme-color" content="#080B0F">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rope Access Maintenance Co. — Facade Repairs & Rope Access Trades">
+<meta property="og:description" content="The scaffold costs more than the repair. Trade-qualified technicians on rope: inspect, repair and report in one visit.">
+<meta property="og:image" content="assets/img/facade.jpg">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"HomeAndConstructionBusiness",
+  "name":"Rope Access Maintenance Co.",
+  "alternateName":"RAM",
+  "description":"Rope access maintenance, repair and inspection for commercial, industrial and residential property.",
+  "telephone":"+00000000000",
+  "email":"hello@example.com",
+  "url":"https://example.com/",
+  "areaServed":{"@type":"AdministrativeArea","name":"Metropolitan and regional"},
+  "address":{"@type":"PostalAddress","addressLocality":"","addressRegion":"","addressCountry":""}
+}
+</script>
+</head>
+<body class="loading">
+
+<!-- ═══ PRELOADER — descent counter, ties into the altitude concept ═══ -->
+<div id="preload" aria-hidden="true">
+  <div class="pl-inner">
+    <div class="pl-num"><span id="plNum">000</span><sup>M</sup></div>
+    <div class="pl-bar"><i id="plBar"></i></div>
+  </div>
+</div>
+
+<!-- ═══ CUSTOM CURSOR — survey reticle ═══ -->
+<div class="cursor" aria-hidden="true">
+  <svg viewBox="0 0 34 34" fill="none">
+    <circle cx="17" cy="17" r="7" stroke="#FF5A1F" stroke-width="1.2" stroke-opacity="0.85"/>
+    <g class="cx" stroke="#FF5A1F" stroke-width="1.2">
+      <path d="M17 1v6M17 27v6M1 17h6M27 17h6"/>
+    </g>
+  </svg>
+  <span class="cursor__label" data-cursor-label></span>
+</div>
+
+<!-- ═══ ALTITUDE RAIL — scroll-linked elevation gauge ═══ -->
+<aside class="rail" aria-hidden="true">
+  <div>
+    <div class="rail__val"><span id="railNum">000</span></div>
+    <div class="rail__unit">M AGL</div>
+  </div>
+  <div class="rail__line"><span class="rail__prog" id="railProg"></span></div>
+  <div class="rail__cap">ELEVATION</div>
+</aside>
+
+<!-- ═══ NAV ═══ -->
+<header class="nav" id="nav">
+  <a href="#top" class="brand" data-cursor="grow" aria-label="Rope Access Maintenance Co. — home">
+    <svg viewBox="0 0 92 152" aria-hidden="true">
+      <rect x="8" y="8" width="16" height="86" fill="currentColor"/>
+      <rect x="68" y="8" width="16" height="86" fill="currentColor"/>
+      <rect x="8" y="41" width="76" height="16" fill="currentColor"/>
+      <rect x="74.4" y="94" width="3.2" height="34" fill="#FF5A1F"/>
+      <path d="M76 152 L71 126.5 H81 Z" fill="#FF5A1F"/>
+    </svg>
+    <span class="brand__txt">
+      <span class="brand__name">Rope Access</span>
+      <span class="brand__sub">Maintenance Co.</span>
+    </span>
+  </a>
+
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#method" data-cursor="grow">Method</a>
+    <a href="#services" data-cursor="grow">Services</a>
+    <a href="#compliance" data-cursor="grow">Compliance</a>
+    <a href="#about" data-cursor="grow">Company</a>
+    <a href="#contact" data-cursor="grow">Contact</a>
+  </nav>
+
+  <a href="tel:+00000000000" class="nav__tel" data-cursor="grow">
+    <span class="dot" aria-hidden="true"></span>000 000 000
+  </a>
+
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+    <i></i><i></i><i></i>
+  </button>
+</header>
+
+<div class="drawer" id="drawer">
+  <a href="#method">Method<small>How the work happens</small></a>
+  <a href="#services">Services<small>Commercial · Industrial · Residential</small></a>
+  <a href="#compliance">Compliance<small>Standards and paperwork</small></a>
+  <a href="#about">Company<small>Who is on the rope</small></a>
+  <a href="#contact">Contact<small>Scope a job</small></a>
+</div>
+
+<main id="top">
+
+<!-- ═══════════════════════ HERO ═══════════════════════ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="grid hero__grid">
+      <div class="hero__type">
+        <div class="hero__kick">
+          <span class="bar"></span>
+          <span class="label">Rope access trades &nbsp;·&nbsp; Working at height</span>
+        </div>
+
+        <h1 class="display h1" data-split>
+          The scaffold costs<br>more than the <span class="em">repair.</span>
+        </h1>
+
+        <p class="lede hero__lede" data-rise>
+          So we don't build one. Trade-qualified technicians abseil the facade, find the fault,
+          fix it on the same rope and hand you the photographs. One visit. No street closure.
+          Tenants stay in the building.
+        </p>
+
+        <div class="hero__cta" data-rise>
+          <a href="#contact" class="btn" data-magnetic data-cursor="grow">
+            <span>Scope a job</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#method" class="btn btn--ghost" data-magnetic data-cursor="grow">
+            <span>See how it works</span>
+          </a>
+        </div>
+
+        <div class="hero__foot">
+          <div data-rise>
+            <span class="label">Working at height since</span>
+            <strong>2010</strong>
+          </div>
+          <div data-rise>
+            <span class="label">Sectors covered</span>
+            <strong>Commercial · Industrial · Residential</strong>
+          </div>
+          <div data-rise>
+            <span class="label">Scoped quote returned in</span>
+            <strong>48 hours</strong>
+          </div>
+        </div>
+      </div>
+
+      <figure class="hero__media" data-parallax="-9">
+        <img src="assets/img/facade.jpg" alt="A rope access technician abseiling down the face of a multi-storey building against a clear sky." width="1100" height="1500" fetchpriority="high">
+        <figcaption class="hero__tag">Level 14 · facade inspection</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STANDARDS TICKER ═══ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track" id="ticker">
+    <span>AS/NZS 4488 Industrial rope access</span>
+    <span>AS/NZS 1891.4 Fall-arrest systems</span>
+    <span>AS/NZS 5532 Anchorage devices</span>
+    <span>WHS Regulations 2022 (WA)</span>
+    <span>IRATA-trained technicians</span>
+    <span>SWMS &amp; JSA on every site</span>
+    <span>$20M public liability</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════ MANIFEST ═══════════════════════ -->
+<section class="pad" id="manifest">
+  <div class="wrap">
+    <div class="grid manifest__grid">
+      <figure class="manifest__media" data-parallax="-7">
+        <img src="assets/img/hero.jpg" alt="Two technicians suspended on ropes recoating the underside of a steel structure." width="1100" height="1600" loading="lazy">
+      </figure>
+
+      <div class="manifest__body">
+        <span class="label" data-rise>01 — The problem</span>
+
+        <h2 class="display h2 manifest__quote" data-split style="margin-top:var(--s3)">
+          Most of what you pay to fix a building is the price of <em>standing next to it.</em>
+        </h2>
+
+        <p data-rise>
+          A sealant joint fails on level nine. The repair is four hours of work and a few hundred
+          dollars in materials. The quote comes back at five figures, because before anyone can
+          touch the joint, a scaffold has to go up the side of the building, a footpath has to be
+          hoarded, a traffic management plan has to be lodged, and the whole thing has to come down
+          again three weeks later.
+        </p>
+        <p data-rise>
+          Then the leak comes back next winter, because the crew that erected the scaffold wasn't
+          the crew that diagnosed the fault, and nobody photographed what was actually behind
+          the cladding.
+        </p>
+        <p data-rise>
+          We think that is backwards. The access should be the cheapest part of the job and the
+          diagnosis should be the most careful part. Rope access lets us invert the cost: two
+          technicians, two independently anchored ropes, and the same pair of hands that finds
+          the defect is the pair that repairs it and writes it up.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ METHOD / BENTO ═══════════════════════ -->
+<section class="pad light" id="method">
+  <div class="wrap">
+    <span class="label" data-rise>02 — Access, priced honestly</span>
+    <h2 class="display h2" data-split style="margin-top:var(--s3); max-width:16ch;">
+      Four ways up.<br>Only one of them<br>is the actual job.
+    </h2>
+    <p class="lede" data-rise style="margin-top:var(--s4)">
+      Every method below is legitimate and we will tell you when one of the others is the right
+      call. This is what the choice actually costs you.
+    </p>
+
+    <div class="bento">
+      <article class="cell cell--a" data-rise>
+        <div class="cell__head"><h3 class="h3">Scaffold</h3><span class="cell__idx">A</span></div>
+        <p>Safe, stable, and the right answer for full re-clads. Also a hoarding permit, a traffic
+           plan, and three weeks of your building wrapped in steel before work starts.</p>
+        <dl class="cell__metrics">
+          <div class="metric"><dt>Setup</dt><dd>2–4 wks</dd></div>
+          <div class="metric"><dt>Street impact</dt><dd>High</dd></div>
+          <div class="metric"><dt>Relative cost</dt><dd>×8</dd></div>
+        </dl>
+      </article>
+
+      <article class="cell cell--b" data-rise>
+        <div class="cell__head"><h3 class="h3">Elevated work platform</h3><span class="cell__idx">B</span></div>
+        <p>Fast to mobilise and excellent for low-rise. Needs firm level ground, a clear
+           setback and a spotter — which most CBD frontages and podium roofs do not have.</p>
+        <dl class="cell__metrics">
+          <div class="metric"><dt>Setup</dt><dd>1 day</dd></div>
+          <div class="metric"><dt>Reach limit</dt><dd>~12 lvl</dd></div>
+          <div class="metric"><dt>Relative cost</dt><dd>×3</dd></div>
+        </dl>
+      </article>
+
+      <article class="cell cell--c" data-rise>
+        <div class="cell__head"><h3 class="h3">Swing stage</h3><span class="cell__idx">C</span></div>
+        <p>Good for repetitive work across a whole elevation. Needs compliant roof anchors,
+           a rigging crew and a certified davit set — and it moves at the speed of the winch.</p>
+        <dl class="cell__metrics">
+          <div class="metric"><dt>Setup</dt><dd>2–5 days</dd></div>
+          <div class="metric"><dt>Street impact</dt><dd>Medium</dd></div>
+          <div class="metric"><dt>Relative cost</dt><dd>×4</dd></div>
+        </dl>
+      </article>
+
+      <article class="cell cell--d" data-rise>
+        <div class="cell__head"><h3 class="h3">Rope access</h3><span class="cell__idx">D · ours</span></div>
+        <p>Two technicians on two independent lines. On site in the morning, working by
+           mid-morning, gone by knock-off. Nothing left attached to your building.</p>
+        <dl class="cell__metrics">
+          <div class="metric"><dt>Setup</dt><dd>90 min</dd></div>
+          <div class="metric"><dt>Street impact</dt><dd>None</dd></div>
+          <div class="metric"><dt>Relative cost</dt><dd>×1</dd></div>
+        </dl>
+      </article>
+
+      <article class="cell cell--wide" data-rise>
+        <div>
+          <h3 class="h3" style="margin-bottom:var(--s2)">And when rope isn't right, we say so.</h3>
+          <p>Full re-clads, structural remediation and anything needing a materials hoist belong on
+             scaffold. We will quote the scaffold job honestly or hand you to someone who does it
+             better — we would rather lose the job than dangle a technician where a platform belongs.</p>
+        </div>
+        <a href="#contact" class="btn" data-magnetic data-cursor="grow">
+          <span>Ask which method fits</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ SERVICES — pinned horizontal ═══════════════════════ -->
+<section class="hscroll" id="services" aria-label="Services by sector">
+  <div class="wrap" style="padding-top:clamp(var(--s7),10vw,var(--s9))">
+    <span class="label" data-rise>03 — Scope of work</span>
+    <h2 class="display h2" data-split style="margin-top:var(--s3); max-width:14ch;">
+      Everything above the first floor.
+    </h2>
+    <p class="lede" data-rise style="margin-top:var(--s4)">
+      Twenty-two trades, three sectors, one access method. If it sits on a facade, a roof, a tank
+      or a tower, it is on this list.
+    </p>
+  </div>
+
+  <div class="hscroll__viewport">
+    <div class="hscroll__track" id="hTrack">
+
+      <article class="sector" data-cursor="tag" data-cursor-text="Commercial">
+        <div class="sector__img">
+          <img src="assets/img/commercial.jpg" alt="A glass curtain-wall office tower reflecting cloud at dusk." width="1100" height="1500" loading="lazy">
+          <span class="sector__no">01 / City &amp; Commercial</span>
+        </div>
+        <div class="sector__body">
+          <h3 class="h3">Towers, podiums and everything a strata manager gets blamed for</h3>
+          <p>Facade condition audits with photographic defect registers, planned maintenance
+             programmes costed per elevation, and same-day response for water ingress.</p>
+          <ul class="sector__list">
+            <li>Pressure cleaning</li>
+            <li>Painting &amp; recoating</li>
+            <li>Rust restoration</li>
+            <li>Leak detection &amp; repair</li>
+            <li>Expansion joint sealing</li>
+            <li>Window cleaning</li>
+            <li>Roof restoration</li>
+            <li>Industrial coatings</li>
+            <li>Concrete repairs</li>
+            <li>Graffiti removal</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="sector" data-cursor="tag" data-cursor-text="Industrial">
+        <div class="sector__img">
+          <img src="assets/img/industrial.jpg" alt="A technician rappelling down a tall concrete silo, photographed in black and white." width="1600" height="1067" loading="lazy">
+          <span class="sector__no">02 / Industrial</span>
+        </div>
+        <div class="sector__body">
+          <h3 class="h3">Silos, stacks and structures that cannot afford a long shutdown</h3>
+          <p>We work to your shutdown window, not ours. Blast, coat and inspect from rope so the
+             asset is back in service in days rather than weeks.</p>
+          <ul class="sector__list">
+            <li>Silo cleaning</li>
+            <li>Industrial coatings</li>
+            <li>Coating inspection</li>
+            <li>Tower painting</li>
+            <li>Abrasive blasting</li>
+            <li>Construction support</li>
+            <li>Confined space entry</li>
+            <li>Structural steel repair</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="sector" data-cursor="tag" data-cursor-text="Residential">
+        <div class="sector__img">
+          <img src="assets/img/residential.jpg" alt="A modern low-rise apartment building with balconies, seen from below against blue sky." width="1100" height="1500" loading="lazy">
+          <span class="sector__no">03 / Residential</span>
+        </div>
+        <div class="sector__body">
+          <h3 class="h3">The pitch nobody else will get a ladder to</h3>
+          <p>Steep roofs, three-storey walk-ups and the gutter above the pool. If a ladder is
+             the wrong answer, rope is usually the cheap one.</p>
+          <ul class="sector__list">
+            <li>Roof cleaning &amp; inspection</li>
+            <li>Roof painting</li>
+            <li>House painting</li>
+            <li>Gutters &amp; downpipes</li>
+            <li>Pressure cleaning</li>
+            <li>Window cleaning</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="sector" data-cursor="tag" data-cursor-text="Emergency">
+        <div class="sector__img">
+          <img src="assets/img/gear.jpg" alt="Close-up of carabiners, descenders and slings racked on a rope access harness." width="1400" height="933" loading="lazy">
+          <span class="sector__no">04 / Make-safe</span>
+        </div>
+        <div class="sector__body">
+          <h3 class="h3">When something is about to come off the building</h3>
+          <p>Loose cladding, a cracked panel, a failed fixing after a storm front. We rig,
+             make safe and photograph the cause — then quote the permanent fix separately.</p>
+          <ul class="sector__list">
+            <li>Storm damage make-safe</li>
+            <li>Loose cladding removal</li>
+            <li>Panel &amp; fixing checks</li>
+            <li>Netting &amp; exclusion zones</li>
+            <li>Insurance photo reports</li>
+            <li>Out-of-hours call-out</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <div class="hscroll__hint" aria-hidden="true">
+    <span class="label">Drag / scroll</span>
+    <span class="bar"><i id="hBar"></i></span>
+  </div>
+</section>
+
+<!-- ═══════════════════════ STATS ═══════════════════════ -->
+<section class="pad">
+  <div class="wrap">
+    <span class="label" data-rise>04 — The numbers that matter</span>
+    <div class="stats" style="margin-top:var(--s6)">
+      <div class="stat" data-rise>
+        <div class="stat__v num"><span data-count="15">0</span><sup>+</sup></div>
+        <p class="stat__k">Years working above the city — commercial, industrial and residential.</p>
+      </div>
+      <div class="stat" data-rise>
+        <div class="stat__v num"><span data-count="0">0</span></div>
+        <p class="stat__k">Scaffold days needed on a standard facade repair. The building stays uncovered.</p>
+      </div>
+      <div class="stat" data-rise>
+        <div class="stat__v num"><sup style="top:-1.9em">&lt;</sup><span data-count="0.5" data-decimals="1">0</span></div>
+        <p class="stat__k">Reportable incidents per 100,000 rope-access hours, industry-wide — the best record of any work-at-height method.<a href="#fn1" style="color:var(--signal)">*</a></p>
+      </div>
+      <div class="stat" data-rise>
+        <div class="stat__v num"><span data-count="48">0</span><sup>hr</sup></div>
+        <p class="stat__k">From site walk-through to a scoped, itemised quote in your inbox.</p>
+      </div>
+    </div>
+    <p id="fn1" class="label" style="margin-top:var(--s5); max-width:70ch; line-height:1.9;">
+      * Source: IRATA International Work &amp; Safety Analysis 2025, covering 33.6 million reported
+      on-rope hours across 700+ member companies.
+    </p>
+  </div>
+</section>
+
+<!-- ═══════════════════════ COMPLIANCE ═══════════════════════ -->
+<section class="pad light" id="compliance">
+  <div class="rope" aria-hidden="true">
+    <svg viewBox="0 0 2 1000" preserveAspectRatio="none">
+      <path id="ropePath" d="M1 0 V1000" stroke="#FF5A1F" stroke-width="2" fill="none"/>
+    </svg>
+    <span class="rope__node" id="ropeNode"></span>
+  </div>
+  <div class="wrap">
+    <div class="grid comply__grid">
+      <div class="comply__head">
+        <span class="label" data-rise>05 — Paperwork</span>
+        <h2 class="display h2" data-split style="margin-top:var(--s3)">
+          The report is<br>half the job.
+        </h2>
+        <p class="lede" data-rise style="margin-top:var(--s4)">
+          A council of owners cannot approve what it cannot see. Every visit ends with dated,
+          geotagged photographs of what we found, what we did, and what we recommend watching.
+          You forward the file. You do not defend it.
+        </p>
+        <div style="margin-top:var(--s5)" data-rise>
+          <a href="#contact" class="btn btn--ghost" data-magnetic data-cursor="grow">
+            <span>Request a sample report</span>
+          </a>
+        </div>
+      </div>
+
+      <ul class="comply__list">
+        <li data-rise>
+          <span class="code">AS/NZS<br>4488</span>
+          <div>
+            <h4>Industrial rope access systems</h4>
+            <p>Twin-rope working at all times. Every technician on site holds a current
+               rope access certification with a logged hours record.</p>
+          </div>
+        </li>
+        <li data-rise>
+          <span class="code">AS/NZS<br>1891.4</span>
+          <div>
+            <h4>Fall-arrest system selection and use</h4>
+            <p>Anchors, harnesses and lanyards inspected before every descent and formally
+               examined at intervals not exceeding twelve months.</p>
+          </div>
+        </li>
+        <li data-rise>
+          <span class="code">AS/NZS<br>5532</span>
+          <div>
+            <h4>Anchorage device testing</h4>
+            <p>We pull-test the roof anchors we intend to use and give you the results — most
+               strata buildings we attend have no anchor register at all.</p>
+          </div>
+        </li>
+        <li data-rise>
+          <span class="code">WHS<br>2022</span>
+          <div>
+            <h4>Safe Work Method Statement, before mobilisation</h4>
+            <p>A job-specific SWMS and rescue plan lands in your inbox before we arrive —
+               not on a clipboard at the gate.</p>
+          </div>
+        </li>
+        <li data-rise>
+          <span class="code">RESCUE</span>
+          <div>
+            <h4>A rescue plan that names a person</h4>
+            <p>Every crew carries the equipment and the training to recover a colleague from
+               rope without waiting for emergency services.</p>
+          </div>
+        </li>
+        <li data-rise>
+          <span class="code">COVER</span>
+          <div>
+            <h4>Insurance certificates on request, not on chase</h4>
+            <p>Public liability and workers' compensation certificates of currency attached
+               to every quote as standard.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+<section class="pad" id="about">
+  <div class="wrap">
+    <div class="grid about__grid">
+      <div class="about__l">
+        <span class="label" data-rise>06 — The company</span>
+        <h2 class="display h2" data-split style="margin-top:var(--s3); max-width:15ch;">
+          Tradespeople who<br>happen to abseil.
+        </h2>
+
+        <figure class="about__media" data-parallax="-6">
+          <img src="assets/img/tech.jpg" alt="A rope access technician in a yellow helmet and full harness working at height." width="1000" height="1400" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="about__r">
+        <p data-rise>
+          Most companies working at height are access companies. They get a trade up the building
+          and back down again, and the trade turns up in a separate vehicle on a separate day at a
+          separate rate. Two mobilisations, two inductions, and a gap between the person who saw
+          the problem and the person who fixed it.
+        </p>
+        <p data-rise>
+          Rope Access Maintenance Co. is built the other way round. We hire painters,
+          renderers, sealant applicators, coating inspectors and roof plumbers, and then we train
+          them on rope. The technician hanging outside level nine is the tradesperson doing the
+          work, which is why a defect gets diagnosed and repaired inside the same descent.
+        </p>
+        <p data-rise>
+          Fifteen years of that across the region — CBD curtain wall, heavy industry,
+          grain terminals, and a long list of suburban roofs nobody else would quote. We work for
+          strata managers, facilities managers, industrial asset owners and homeowners, and we
+          quote all four the same way: itemised, with the access shown as its own line so you can
+          see exactly what it costs.
+        </p>
+
+        <dl class="values" data-rise>
+          <div><dt>Safety</dt><dd>Twin rope, every time. No exceptions for a five-minute job.</dd></div>
+          <div><dt>Honesty</dt><dd>We tell you when rope is the wrong method and quote it that way.</dd></div>
+          <div><dt>Respect</dt><dd>Your tenants keep working. We plan noise and access around them.</dd></div>
+          <div><dt>Evidence</dt><dd>Photographs before, during and after. Every job, no charge.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ PULL QUOTES ═══════════════════════ -->
+<section class="pad light">
+  <div class="wrap">
+    <span class="label" data-rise>07 — Clients who kept the number</span>
+    <div class="quotes" style="margin-top:var(--s6)">
+      <figure class="quote" data-rise>
+        <blockquote>The previous contractor patched the same joint three winters running. The crew
+          spent half a day finding where the water was actually tracking from and the leak has
+          not come back since. The photographs were what convinced the council of owners.</blockquote>
+        <figcaption>Strata Manager · 22-storey residential tower, city CBD</figcaption>
+      </figure>
+      <figure class="quote quote--offset" data-rise>
+        <blockquote>We had a four-day shutdown window and a coating survey that everyone told us
+          needed scaffold. They were on the silo the first morning and off it on day three,
+          with the inspection report attached.</blockquote>
+        <figcaption>Maintenance Superintendent · Grain handling facility, regional</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+<section class="pad" id="contact">
+  <div class="wrap">
+    <div class="grid contact__grid">
+
+      <div class="contact__l">
+        <span class="label" data-rise>08 — Start here</span>
+        <h2 class="display h2" data-split style="margin-top:var(--s3); max-width:14ch;">
+          Tell us what's wrong<br>and how high it is.
+        </h2>
+        <p class="lede" data-rise style="margin-top:var(--s4)">
+          Photographs from the ground are enough to start. We will tell you whether it is a rope
+          job, book a walk-through, and have an itemised quote back to you inside two business days.
+        </p>
+
+        <ul class="contact__details">
+          <li data-rise>
+            <span class="label k">Call the crew directly</span>
+            <a href="tel:+00000000000" data-cursor="grow">000 000 000</a>
+          </li>
+          <li data-rise>
+            <span class="label k">Send drawings, photos, scopes</span>
+            <a href="mailto:hello@example.com" data-cursor="grow" style="font-size:clamp(1rem,1.4vw,1.3rem)">hello@example.com</a>
+          </li>
+          <li data-rise>
+            <span class="label k">Working across</span>
+            <a href="#contact" data-cursor="grow" style="pointer-events:none">Metro &amp; regional</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="contact__form">
+        <form id="enquiry" novalidate>
+          <fieldset style="border:0;padding:0;margin:0 0 var(--s5)">
+            <legend class="label" style="margin-bottom:14px">What kind of property? <span class="req">*</span></legend>
+            <div class="chipset">
+              <label class="chip"><input type="radio" name="sector" value="Commercial" required><span>Commercial</span></label>
+              <label class="chip"><input type="radio" name="sector" value="Industrial"><span>Industrial</span></label>
+              <label class="chip"><input type="radio" name="sector" value="Residential"><span>Residential</span></label>
+              <label class="chip"><input type="radio" name="sector" value="Make-safe"><span>Urgent make-safe</span></label>
+            </div>
+            <span class="msg" id="sectorMsg" style="display:none">Pick one so we send the right crew</span>
+          </fieldset>
+
+          <div class="field--row" style="margin-bottom:var(--s4)">
+            <div class="field">
+              <label for="f-name">Name <span class="req">*</span></label>
+              <input type="text" id="f-name" name="name" autocomplete="name" placeholder="Jordan Blake" required>
+              <span class="msg">We need a name for the site paperwork</span>
+            </div>
+            <div class="field">
+              <label for="f-company">Company or strata plan</label>
+              <input type="text" id="f-company" name="company" autocomplete="organization" placeholder="Optional">
+            </div>
+          </div>
+
+          <div class="field--row" style="margin-bottom:var(--s4)">
+            <div class="field">
+              <label for="f-phone">Phone <span class="req">*</span></label>
+              <input type="tel" id="f-phone" name="phone" autocomplete="tel" placeholder="04__ ___ ___" required>
+              <span class="msg">Enter a contactable phone number</span>
+            </div>
+            <div class="field">
+              <label for="f-email">Email <span class="req">*</span></label>
+              <input type="email" id="f-email" name="email" autocomplete="email" placeholder="you@company.com.au" required>
+              <span class="msg">Check the email address</span>
+            </div>
+          </div>
+
+          <div class="field--row" style="margin-bottom:var(--s4)">
+            <div class="field">
+              <label for="f-address">Site address</label>
+              <input type="text" id="f-address" name="address" autocomplete="street-address" placeholder="Street, suburb">
+            </div>
+            <div class="field">
+              <label for="f-height">How high is the work?</label>
+              <select id="f-height" name="height">
+                <option value="">Select</option>
+                <option>Ground to 2 levels</option>
+                <option>3–6 levels</option>
+                <option>7–15 levels</option>
+                <option>Over 15 levels</option>
+                <option>Tank, silo, stack or tower</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-msg">What needs doing? <span class="req">*</span></label>
+            <textarea id="f-msg" name="message" placeholder="e.g. Water coming through the ceiling on level 9, south-east corner. Suspect the expansion joint above. Building is 14 levels, no roof anchors that we know of." required></textarea>
+            <span class="msg">A sentence or two is plenty</span>
+          </div>
+
+          <div class="form__foot">
+            <button type="submit" class="btn" data-magnetic data-cursor="grow">
+              <span>Send the job through</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <p class="form__note">Answered by a technician, not a call centre. Weekdays 6am–5pm.</p>
+          </div>
+
+          <div class="form__ok" id="formOk" role="status">
+            Received. A technician will call you on the number above within one business day —
+            and if this is a make-safe, call <a href="tel:+00000000000" style="color:var(--signal)">000 000 000</a> now instead of waiting.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ CAREERS ═══════════════════════ -->
+<section class="pad light">
+  <div class="wrap">
+    <div class="careers">
+      <div class="careers__t">
+        <span class="label" data-rise>09 — Working here</span>
+        <h2 class="display h2" data-split style="margin-top:var(--s3); font-size:clamp(2rem,4vw,4rem)">
+          Bring a trade.<br>We'll teach the rope.
+        </h2>
+      </div>
+      <div class="careers__b">
+        <p data-rise style="font-size:1.05rem; line-height:1.62">
+          We hire technicians of any gender and any background. What we look for is a trade
+          ticket, a clean approach to safety and someone who will say "stop" out loud when
+          something looks wrong. We actively encourage under-represented
+          people to apply.
+        </p>
+        <div style="margin-top:var(--s4)" data-rise>
+          <a href="mailto:hello@example.com?subject=Application%20%E2%80%94%20rope%20access%20technician" class="btn btn--ghost" data-magnetic data-cursor="grow">
+            <span>Send your résumé</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__claim" data-split>Nothing<br>stays<br>unreachable.</p>
+
+    <div class="foot__cols">
+      <div>
+        <h5>Rope Access Maintenance Co.</h5>
+        <p style="margin:0;max-width:34ch;color:var(--slate);font-size:.92rem">
+          Rope access maintenance, repair and inspection.
+          Commercial, industrial and residential.
+        </p>
+      </div>
+      <div>
+        <h5>Sectors</h5>
+        <ul>
+          <li><a href="#services">City &amp; Commercial</a></li>
+          <li><a href="#services">Industrial</a></li>
+          <li><a href="#services">Residential</a></li>
+          <li><a href="#services">Urgent make-safe</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#method">Access methods</a></li>
+          <li><a href="#compliance">Standards &amp; reporting</a></li>
+          <li><a href="#about">Who we are</a></li>
+          <li><a href="mailto:hello@example.com">Careers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+00000000000">000 000 000</a></li>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><span style="color:var(--slate);font-size:.92rem">Metro &amp; regional</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot__base">
+      <p>© <span id="yr">2026</span> Rope Access Maintenance Co.</p>
+      <p>Working to AS/NZS 4488 · 1891.4 · 5532</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
